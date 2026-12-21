@@ -1,5 +1,7 @@
 # Frontier AI Video Models Guide — Kling 4.5, Seedance 2.6, Muse Video 2 & HappyWan (Specs, Limits & Pricing)
 
+**English** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md)
+
 An objective, specification-first reference comparing four December 2026 multimodal AI video generation models—**Kuaishou Kling 4.5 Preview**, **ByteDance Seedance 2.6**, **Meta Muse Video 2**, and **Alibaba HappyWan / HappyWan Prime**—including official capabilities, input/output constraints, workflow differences, and transparent per-run cost calculations.
 
 ## Quick Side-by-Side Specification Matrix
