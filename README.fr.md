@@ -1,6 +1,6 @@
 # Guide des modèles vidéo IA (Décembre 2026) : Kling 4.5, Seedance 2.6, Muse Video 2 et HappyWan
 
-[English](README.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md)
+[English](README.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Español](README.es.md) · [Português](README.pt.md) · [한국어](README.ko.md)
 
 Référence factuelle des spécifications officielles, limites de références multimodales et coûts par génération (en crédits et USD) des quatre modèles vidéo IA phares de décembre 2026 disponibles dans un seul espace de travail sur [MixVio AI](https://mixvio.ai/fr/models).
 

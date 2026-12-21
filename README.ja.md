@@ -1,6 +1,6 @@
 # AI動画モデル仕様・料金ガイド（2026年12月）：Kling 4.5 / Seedance 2.6 / Muse Video 2 / HappyWan
 
-[English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語**
+[English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · **日本語** · [Español](README.es.md) · [Português](README.pt.md) · [한국어](README.ko.md)
 
 2026年12月時点の最新マルチモーダルAI動画モデル4種の公式仕様・参照上限・リアルタイム料金（クレジット＆USD換算）比較表です。4モデルすべて [MixVio AI](https://mixvio.ai/ja/models) で横断利用できます。
 

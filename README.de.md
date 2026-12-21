@@ -1,6 +1,6 @@
 # Leitfaden KI-Videomodelle (Dezember 2026): Kling 4.5, Seedance 2.6, Muse Video 2 & HappyWan
 
-[English](README.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md)
+[English](README.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Español](README.es.md) · [Português](README.pt.md) · [한국어](README.ko.md)
 
 Objektiver Faktenvergleich der offiziellen Spezifikationen, Referenzlimits und transparenten Credit-/USD-Kosten der vier wichtigsten KI-Videomodelle vom Dezember 2026 — alle gemeinsam nutzbar auf [MixVio AI](https://mixvio.ai/de/models).
 

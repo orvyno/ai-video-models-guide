@@ -1,0 +1,16 @@
+# Guia de modelos de vídeo IA (Dezembro 2026): Kling 4.5, Seedance 2.6, Muse Video 2 e HappyWan
+
+[English](README.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Español](README.es.md) · **Português** · [한국어](README.ko.md)
+
+Referência objetiva de especificações oficiais, limites de referências multimodais e custos reais em créditos/USD dos quatro principais modelos de vídeo IA de dezembro de 2026 disponíveis lado a lado no [MixVio AI](https://mixvio.ai/pt/models).
+
+## Tabela comparativa (verificada em 20/12/2026)
+
+| Modelo | Provedor | Duração | Resolução | Entradas e limites de referências | Áudio nativo | Edição / Extensão | Créditos MixVio (USD aprox. US$ 0,027–0,04/cr) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **[Kling 4.5 Preview](https://mixvio.ai/pt/models/kling-4-5)** | Kuaishou | **3–45 s** | Rascunho 480p, 1080p HD | Texto (22.000 car.), quadro inicial e final opcional | Sempre ativo (diálogo multilíngue, SFX, música) | Rascunho 480p → renderização 1080p fixa | 6–311 créditos (5s 480p = 9 cr / ~US$ 0,24–0,36; 5s 1080p = 35 cr / ~US$ 0,93–1,40) |
+| **[Seedance 2.6](https://mixvio.ai/pt/models/seedance-2-6)** | ByteDance | **4–30 s** | 720p, 1080p, **4K nativo** | Texto, quadros início/fim ou **50 ref.** (30 imagens, 10 vídeos ≤30s, 10 áudios ≤30s) | Ativo por padrão (alternável) | Edição Vídeo para Vídeo (4–30s) + Estender | 31–1.266 créditos (5s 720p = 43 cr; 5s 4K = 171 cr / ~US$ 4,56–6,84) |
+| **[Muse Video 2](https://mixvio.ai/pt/models/muse-video-2)** | Meta | **4–30 s** | 720p (24 fps) | Texto (10.000 car.), foto inicial, **20 imagens + 5 áudios**; edição **1–5 vídeos** (≤30s) | Sempre ativo (diálogo, SFX, ambiente) | Edição por instruções (1–5 vídeos) + continuação nativa | 7–173 créditos (4s = 7 cr; 5s = 9 cr / ~US$ 0,24–0,36; 10s = 17 cr / ~US$ 0,45–0,68) |
+| **[HappyWan / Prime](https://mixvio.ai/pt/models/happy-wan)** | Alibaba | **2–45 s** | 480p, 720p, 1080p | Texto (25.000 car.), início/fim ou **70 ref.** (50 fotos, 10 vídeos ≤45s, 10 áudios ≤45s) | Ativo por padrão (30+ idiomas) | Edição guiada por texto e continuação | 4–315 créditos Standard (5–441 créditos Prime) |
+
+No [MixVio AI](https://mixvio.ai/pt/models), a cotação exata em créditos aparece antes da geração, os arquivos ficam privados por padrão e execuções com falha devolvem os créditos automaticamente.
